@@ -1,0 +1,1 @@
+{"indexes":[{"v":{"$numberInt":"2"},"key":{"_id":{"$numberInt":"1"}},"name":"_id_"},{"v":{"$numberInt":"2"},"key":{"education_id":{"$numberInt":"1"}},"name":"education_id_1","background":true,"unique":true}],"uuid":"e54a2b44bab54f2fb11f7c1dbc3cebc8","collectionName":"educations","type":"collection"}
